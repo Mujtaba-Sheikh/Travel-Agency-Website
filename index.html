@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo | Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <span>TravelGo</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#contact">Contact</a>
+                <a href="#book" class="btn book-btn">Book Now</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>EXPLORE THE <span class="highlight">WORLD</span></h1>
+                <p>Discover amazing destinations with our affordable travel packages</p>
+                <a href="#destinations" class="btn">Explore Tours</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="Pic-1.avif" alt="Bali">
+                    <div class="destination-info">
+                        <h3>Bali, Indonesia</h3>
+                        <p>From $899</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="Pic-2.avif" alt="Paris">
+                    <div class="destination-info">
+                        <h3>Paris, France</h3>
+                        <p>From $1299</p>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="Pic-3.avif" alt="Tokyo">
+                    <div class="destination-info">
+                        <h3>Tokyo, Japan</h3>
+                        <p>From $1499</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Best Packages</h2>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Basic</h3>
+                        <div class="price">$499<span>/person</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 5 Days Trip</li>
+                        <li><i class="fas fa-check"></i> 3 Star Hotel</li>
+                        <li><i class="fas fa-check"></i> Breakfast</li>
+                        <li><i class="fas fa-times"></i> Flight Tickets</li>
+                    </ul>
+                    <button class="btn">Select Package</button>
+                </div>
+                <div class="package-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="package-header">
+                        <h3>Standard</h3>
+                        <div class="price">$799<span>/person</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 7 Days Trip</li>
+                        <li><i class="fas fa-check"></i> 4 Star Hotel</li>
+                        <li><i class="fas fa-check"></i> All Meals</li>
+                        <li><i class="fas fa-check"></i> Flight Tickets</li>
+                    </ul>
+                    <button class="btn">Select Package</button>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Premium</h3>
+                        <div class="price">$1299<span>/person</span></div>
+                    </div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 10 Days Trip</li>
+                        <li><i class="fas fa-check"></i> 5 Star Hotel</li>
+                        <li><i class="fas fa-check"></i> Luxury Meals</li>
+                        <li><i class="fas fa-check"></i> VIP Services</li>
+                    </ul>
+                    <button class="btn">Select Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Plan Your Trip</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Phone">
+                <select required>
+                    <option value="">Select Destination</option>
+                    <option>Bali, Indonesia</option>
+                    <option>Paris, France</option>
+                    <option>Tokyo, Japan</option>
+                </select>
+                <button type="submit" class="btn">Get Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-plane"></i>
+                    <span>TravelGo</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <p>&copy; 2024 TravelGo. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
